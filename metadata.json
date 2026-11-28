@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate UCC",
+  "description": "A friendly study companion for students at the University of Cape Coast (UCC), Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
